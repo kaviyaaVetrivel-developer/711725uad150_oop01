@@ -9,5 +9,11 @@ class EBook(Item):
     def describe(self):
         return f"{self.title} by {self.author} (e-book, {self.file_size} MB)"
 
+    def borrow(self):
+        return True
+
+    def loan_days(self):
+        return 7
+
     def __repr__(self):
         return f"EBook({self.title!r}, {self.author!r}, {self.file_size!r})"
